@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Combined TestNG Suite">
+    <test name="Annotation and Google Tests">
+        <classes>
+            <class name="TestngDemo.GoogleTest"/>
+            <class name="TestngDemo.AnnotationDemo"/>
+            <!-- Duplicate class is ignored by TestNG -->
+            <class name="TestngDemo.GoogleTest"/>
+        </classes>
+    </test>
+</suite>
